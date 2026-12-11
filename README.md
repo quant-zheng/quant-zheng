@@ -1,51 +1,51 @@
-# 郑汪洋 · 独立开发者
+# Wangyang Zheng · Independent Developer
 
-做三件事：**脚本自动化 / 数据采集 / 数据看板**。
-不写 PPT，只交付能跑起来的东西。
+I build three things: **automation, data pipelines, and dashboards.**
+
+No slide decks. I ship code that runs.
 
 ---
 
-## 我能做什么
+## What I do
 
-| 服务 | 具体交付 |
+| Service | What you get |
 |---|---|
-| **Python 脚本定制** | 批量处理文件、表格自动化、定时任务、格式转换 |
-| **数据采集** | 网页公开数据、电商价格/库存、榜单导出为 Excel |
-| **数据看板** | 把散乱的表格变成一张能看懂的报表（带公式，可自己更新） |
+| **Python automation** | Batch file processing, spreadsheet workflows, scheduled jobs, format conversion |
+| **Data collection** | Public web data, price/inventory tracking, leaderboards — delivered as clean Excel/CSV |
+| **Dashboards** | Scattered tables turned into one screen you can actually read, with live data |
 
 ---
 
-## 作品（都是线上可访问的）
+## Work (all live and clickable)
 
-### [SolScope](https://github.com/quant-zheng/solscope) — Solana 代币风险评分
-粘贴任意 Solana 地址，得到一个 0–100 的风险分，**每扣一分都有文字理由**：
-链上权限是否还在、持仓集中度、最深池子的退出滑点。
-[在线体验](http://47-85-60-231.sslip.io/solscope/)
+### [SolScope](https://github.com/quant-zheng/solscope) — Solana token risk scoring
+Paste any Solana address, get a 0–100 risk score where **every point deducted has a written reason**: mint authority still active, holder concentration, exit slippage on the deepest pool.
+[Try it live](http://47-85-60-231.sslip.io/solscope/)
 
-### [SolPulse](https://github.com/quant-zheng/solpulse) — 永续合约资金费率雷达
-把 40+ 交易所的 1,200 个永续合约聚合成每个币一行结论：
-谁在拥挤、跨所价差多少、值不值得看。
-[在线体验](http://47-85-60-231.sslip.io/pulse/)
+### [SolPulse](https://github.com/quant-zheng/solpulse) — perpetual funding-rate radar
+Aggregates 1,200 perpetual contracts across 40+ exchanges into one line per token: who is crowded, what the cross-venue spread is, whether it is worth a look.
+[Try it live](http://47-85-60-231.sslip.io/pulse/)
 
-### [xltool](https://github.com/quant-zheng/xltool) — 表格批量处理工具
-把「多表合并 / 去重 / 格式转换 / 数据自检」做成四条命令。财务和运营每月要处理的
-十几份表格，几分钟跑完，列名不一致也能自动对齐。
-（`merge` / `dedupe` / `convert` / `report`，单文件约 200 行，MIT）
+### [xltool](https://github.com/quant-zheng/xltool) — spreadsheet batch processing CLI
+Merge / dedupe / convert / profile, as four commands. The dozen spreadsheets finance and ops reconcile every month now take minutes, and mismatched column names align themselves.
+(`merge` / `dedupe` / `convert` / `report`, single file ~200 lines, MIT)
 
-三个项目都是**零/单依赖**、从数据到界面独立完成（Python 标准库 + 原生 JS），从数据管道到前端一个人完成。
+All three are **zero- or single-dependency**, built end to end — data pipeline through front end — by one person (Python standard library + vanilla JS).
 
 ---
 
-## 我怎么做事
+## How I work
 
-- **跑通为止**：交付时远程带你跑一遍，跑不通不收费
-- **7 天保修**：交付后出问题，免费修
-- **先评估后报价**：能不能做、多久、多少钱，先说清楚，双方都认可再开工
-- **不接**：隐私数据抓取、破解、违规内容
+- **It runs, or it's free.** I walk you through it live at delivery. If it doesn't run on your machine, you don't pay.
+- **7-day fix window.** Anything breaks in the first week after delivery, I fix it at no cost.
+- **Scope first, then price.** I tell you whether it's doable, how long, and what it costs before either of us commits.
+- **Not taking:** private/personal data scraping, cracking, or anything that violates a platform's terms.
 
 ---
 
-## 联系方式
+## Contact
 
-- 闲鱼：**代码杂货铺**
-- Fiverr：**solscope_studio**
+- GitHub: open an issue or DM here
+- Fiverr: **solscope_studio**
+
+If you have a spreadsheet problem, a scraping target, or a dashboard nobody wants to look at — tell me the shape of it and I'll tell you what it takes.
